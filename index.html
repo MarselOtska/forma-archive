@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forma — Poster Archive</title>
+<link rel="stylesheet" href="style.css">
+<header><button id="home" aria-label="Forma home"><svg width="35" height="30" viewBox="0 0 35 30" fill="currentColor"><path d="M0 29 10 1h7L7 29zm10 0L20 1h7L17 29zm10 0L30 1h5L25 29z"/></svg>Forma<sup>®</sup></button>
+<nav><button id="show" aria-pressed="true">Exhibit</button><button id="gallery" aria-pressed="false"><svg viewBox="0 0 18 16"><path d="M1 3h3v10H1zm5-2h6v14H6zm8 2h3v10h-3z"/></svg>Gallery</button><button id="grid" aria-pressed="false"><svg viewBox="0 0 16 16"><path d="M1 1h6v6H1zm8 0h6v6H9zM1 9h6v6H1zm8 0h6v6H9z"/></svg>Grid</button></nav>
+<button id="info">Info <span>+</span></button></header>
+<main><section id="exhibit" aria-label="Exhibition"></section><h1>Poster Archive<sup>(15)</sup></h1>
+<section id="stage" aria-label="Poster carousel"></section>
+<div id="controls"><button aria-label="Previous poster" id="prev">←</button><div aria-live="polite"><strong id="title"></strong><small id="number"></small></div><button aria-label="Next poster" id="next">→</button></div>
+<footer><span><i></i>Scroll to explore</span><div id="ticks"></div><button id="expand">View poster <b>↗</b></button></footer>
+<section id="catalog" aria-label="All posters"></section></main>
+<dialog data-lenis-prevent><button id="closeBtn" aria-label="Close">×</button><article></article></dialog>
+<noscript><style>main,header{display:none}</style><a href="all.html">Browse all 15 posters</a></noscript>
+<script src="vendor/gsap.min.js"></script><script src="vendor/lenis.min.js"></script><script src="app.js"></script><script src="exhibit.js"></script></html>

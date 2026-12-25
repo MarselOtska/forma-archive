@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');
+(async()=>{let b=await chromium.launch({channel:'chrome'});let p=await b.newPage({recordVideo:{dir:'validation',size:{width:960,height:600}}});p.on('pageerror',console.error);await p.goto('file://'+process.cwd()+'/index.html');for(let [width,height] of [[1440,900],[390,844],[768,1024],[1920,1080]]){
+await p.setViewportSize({width,height});await p.waitForTimeout(200);for(const n of [0,10,25,50,75,90,100]){
+await p.evaluate(n=>lenis.scrollTo(n*70,{immediate:true,force:true}),n);await p.waitForTimeout(85);await p.screenshot({path:'validation/'+width+'-'+n+'.jpg',quality:80})}
+await p.evaluate(()=>lenis.scrollTo(0,{immediate:true,force:true}));await p.waitForTimeout(180)}
+await p.keyboard.press('ArrowRight');await p.waitForTimeout(1000);console.log(await p.locator('#title').innerText());await p.click('#expand');await p.keyboard.press('Escape');await p.click('#grid');await p.click('#catalog button:first-child');await p.click('#closeBtn');await p.click('#gallery');await p.click("#show");await p.click("#gallery");await p.click("#show");await p.click('#info');await p.keyboard.press('Escape');await p.mouse.wheel(0,530);await p.waitForTimeout(1600);console.log(await p.locator('#title').innerText());await p.close();await b.close()})()
